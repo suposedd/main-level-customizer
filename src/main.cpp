@@ -3,10 +3,10 @@
 using namespace geode::prelude;
 
 #include <Geode/modify/MenuLayer.hpp>
-class $modify(LevelSelectLayer) {
-	bool init(int page) {
-		if (!LevelSelectLayer::init(page)) return false;
+class $modify(LevelTools) {
+	static GJGameLevel* getLevel(int id, bool noString) {
+		auto level{LevelTools::getLevel(id, noString)};
 
-		return true;
+		return level;
 	}
 };
